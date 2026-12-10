@@ -895,11 +895,13 @@
 
    <figure><artwork align="left"><![CDATA[
 |   10     |
-|  bits    |         54 bits         |          64 bits           |
+|  bits    |       118-n bits        |          n bits            |
 +----------+-------------------------+----------------------------+
 |1111111010|           0             |       interface ID         |
 +----------+-------------------------+----------------------------+
    ]]></artwork></figure>
+
+   <t>where the interface identifier is as defined in <xref target="II" />.</t>
    
    <t>Link-Local addresses are designed to be used for addressing on a
    single link for purposes such as automatic address configuration,

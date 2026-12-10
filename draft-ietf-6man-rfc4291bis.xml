@@ -20,6 +20,7 @@
 <!ENTITY rfc5952 PUBLIC "" "http://xml2rfc.tools.ietf.org/public/rfc/bibxml/reference.RFC.5952.xml">
 <!ENTITY rfc6164 PUBLIC "" "http://xml2rfc.tools.ietf.org/public/rfc/bibxml/reference.RFC.6164.xml">
 <!ENTITY rfc5942 PUBLIC "" "http://xml2rfc.tools.ietf.org/public/rfc/bibxml/reference.RFC.5942.xml">
+<!ENTITY rfc7934 PUBLIC "" "http://xml2rfc.tools.ietf.org/public/rfc/bibxml/reference.RFC.7934.xml">
 
 
 <!--
@@ -175,8 +176,11 @@
    <t>All interfaces are required to have at least one Link-Local unicast
    address (see <xref target="Node_Required" /> for additional required
    addresses).  A single interface may also have multiple IPv6 addresses
-   of any type (unicast, anycast, and multicast) or scope.  Unicast
-   addresses with a scope greater than link-scope are not needed for
+   of any type (unicast, anycast, and multicast) or scope.  Operational
+   guidance concerning the assignment of multiple IPv6 addresses to
+   general-purpose hosts is discussed in <xref target="RFC7934" derivedContent="BCP204" />.</t>
+
+   <t>Unicast addresses with a scope greater than link-scope are not needed for
    interfaces that are not used as the origin or destination of any IPv6
    packets to or from non-neighbors.  This is sometimes convenient for
    point-to-point interfaces.  There is one exception to this addressing
@@ -1481,6 +1485,7 @@
     &rfc7721;
     &rfc7421;
     &rfc5942;
+    &rfc7934;
 
 <!--
     &rfc7371; 

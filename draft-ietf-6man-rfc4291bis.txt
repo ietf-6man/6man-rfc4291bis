@@ -6,9 +6,9 @@ Network Working Group                                          R. Hinden
 Internet-Draft                                      Check Point Software
 Obsoletes: 4291 (if approved)                                 S. Deering
 Intended status: Standards Track                                 Retired
-Expires: 1 June 2027                                           D. Thaler
+Expires: 13 June 2027                                          D. Thaler
                                                      Armidale Consulting
-                                                        28 November 2026
+                                                        10 December 2026
 
 
                   IP Version 6 Addressing Architecture
@@ -40,7 +40,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 1 June 2027.
+   This Internet-Draft will expire on 13 June 2027.
 
 Copyright Notice
 
@@ -53,9 +53,9 @@ Copyright Notice
 
 
 
-Hinden, et al.             Expires 1 June 2027                  [Page 1]
+Hinden, et al.            Expires 13 June 2027                  [Page 1]
 
-Internet-Draft        IPv6 Addressing Architecture         November 2026
+Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
    Please review these documents carefully, as they describe your rights
@@ -81,45 +81,45 @@ Table of Contents
    1.  Introduction  . . . . . . . . . . . . . . . . . . . . . . . .   3
    2.  IPv6 Addressing . . . . . . . . . . . . . . . . . . . . . . .   3
      2.1.  Addressing Model  . . . . . . . . . . . . . . . . . . . .   4
-     2.2.  Text Representation of IPv6 Addresses . . . . . . . . . .   4
-       2.2.1.  Text Representation of Addresses  . . . . . . . . . .   4
+     2.2.  Text Representation of IPv6 Addresses . . . . . . . . . .   5
+       2.2.1.  Text Representation of Addresses  . . . . . . . . . .   5
        2.2.2.  Text Representation of Address Prefixes . . . . . . .   6
        2.2.3.  Recommendation for outputting IPv6 addresses  . . . .   7
-     2.3.  Address Type Identification . . . . . . . . . . . . . . .   8
+     2.3.  Address Type Identification . . . . . . . . . . . . . . .   9
      2.4.  Unicast Addresses . . . . . . . . . . . . . . . . . . . .   9
        2.4.1.  Interface Identifiers . . . . . . . . . . . . . . . .  10
        2.4.2.  The Unspecified Address . . . . . . . . . . . . . . .  11
-       2.4.3.  The Loopback Address  . . . . . . . . . . . . . . . .  11
+       2.4.3.  The Loopback Address  . . . . . . . . . . . . . . . .  12
        2.4.4.  Global Unicast Addresses  . . . . . . . . . . . . . .  12
        2.4.5.  IPv6 Addresses with Embedded IPv4 Addresses . . . . .  12
          2.4.5.1.  IPv4-Compatible IPv6 Address  . . . . . . . . . .  12
          2.4.5.2.  IPv4-Mapped IPv6 Address  . . . . . . . . . . . .  13
        2.4.6.  Link-Local IPv6 Unicast Addresses . . . . . . . . . .  13
-       2.4.7.  Other Local Unicast IPv6 Addresses  . . . . . . . . .  13
+       2.4.7.  Other Local Unicast IPv6 Addresses  . . . . . . . . .  14
      2.5.  Anycast Addresses . . . . . . . . . . . . . . . . . . . .  14
-       2.5.1.  Required Anycast Address  . . . . . . . . . . . . . .  14
+       2.5.1.  Required Anycast Address  . . . . . . . . . . . . . .  15
      2.6.  Multicast Addresses . . . . . . . . . . . . . . . . . . .  15
        2.6.1.  Pre-Defined Multicast Addresses . . . . . . . . . . .  18
      2.7.  A Node's Required Addresses . . . . . . . . . . . . . . .  19
    3.  IANA Considerations . . . . . . . . . . . . . . . . . . . . .  20
-   4.  Security Considerations . . . . . . . . . . . . . . . . . . .  20
+   4.  Security Considerations . . . . . . . . . . . . . . . . . . .  21
    5.  Acknowledgments . . . . . . . . . . . . . . . . . . . . . . .  21
    6.  References  . . . . . . . . . . . . . . . . . . . . . . . . .  21
      6.1.  Normative References  . . . . . . . . . . . . . . . . . .  21
 
 
 
-Hinden, et al.             Expires 1 June 2027                  [Page 2]
+Hinden, et al.            Expires 13 June 2027                  [Page 2]
 
-Internet-Draft        IPv6 Addressing Architecture         November 2026
+Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
-     6.2.  Informative References  . . . . . . . . . . . . . . . . .  21
+     6.2.  Informative References  . . . . . . . . . . . . . . . . .  22
    Appendix A.  Modified EUI-64 Format Interface Identifiers . . . .  25
-     A.1.  Creating Modified EUI-64 Format Interface Identifiers . .  25
-   Appendix B.  CHANGES SINCE RFC 4291 . . . . . . . . . . . . . . .  28
-     B.1.  Change History Since RFC4291  . . . . . . . . . . . . . .  30
-   Authors' Addresses  . . . . . . . . . . . . . . . . . . . . . . .  34
+     A.1.  Creating Modified EUI-64 Format Interface Identifiers . .  26
+   Appendix B.  CHANGES SINCE RFC 4291 . . . . . . . . . . . . . . .  29
+     B.1.  Change History Since RFC4291  . . . . . . . . . . . . . .  31
+   Authors' Addresses  . . . . . . . . . . . . . . . . . . . . . . .  35
 
 1.  Introduction
 
@@ -165,9 +165,9 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
 
 
 
-Hinden, et al.             Expires 1 June 2027                  [Page 3]
+Hinden, et al.            Expires 13 June 2027                  [Page 3]
 
-Internet-Draft        IPv6 Addressing Architecture         November 2026
+Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
       Note: The term "prefix" is used in several different contexts for
@@ -189,11 +189,15 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    All interfaces are required to have at least one Link-Local unicast
    address (see Section 2.7 for additional required addresses).  A
    single interface may also have multiple IPv6 addresses of any type
-   (unicast, anycast, and multicast) or scope.  Unicast addresses with a
-   scope greater than link-scope are not needed for interfaces that are
-   not used as the origin or destination of any IPv6 packets to or from
-   non-neighbors.  This is sometimes convenient for point-to-point
-   interfaces.  There is one exception to this addressing model:
+   (unicast, anycast, and multicast) or scope.  Operational guidance
+   concerning the assignment of multiple IPv6 addresses to general-
+   purpose hosts is discussed in [BCP204].
+
+   Unicast addresses with a scope greater than link-scope are not needed
+   for interfaces that are not used as the origin or destination of any
+   IPv6 packets to or from non-neighbors.  This is sometimes convenient
+   for point-to-point interfaces.  There is one exception to this
+   addressing model:
 
       A unicast address or a set of unicast addresses may be assigned to
       multiple physical interfaces if the implementation treats the
@@ -211,20 +215,23 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    See [RFC5942] "The IPv6 Subnet Model: The Relationship between Links
    and Subnet Prefixes" for more details.
 
+
+
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                  [Page 4]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
 2.2.  Text Representation of IPv6 Addresses
 
 2.2.1.  Text Representation of Addresses
 
    There are three conventional forms for representing IPv6 addresses as
    text strings:
-
-
-
-
-Hinden, et al.             Expires 1 June 2027                  [Page 4]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
    1.  The preferred form is x:x:x:x:x:x:x:x, where the 'x's are one to
       four hexadecimal digits of the eight 16-bit pieces of the address.
@@ -268,19 +275,19 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
 
       0:0:0:0:0:0:13.1.68.3
 
+
+
+Hinden, et al.            Expires 13 June 2027                  [Page 5]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
          0:0:0:0:0:ffff:129.144.52.38
 
       or in compressed form:
 
       ::13.1.68.3
          ::ffff:129.144.52.38
-
-
-
-Hinden, et al.             Expires 1 June 2027                  [Page 5]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
 2.2.2.  Text Representation of Address Prefixes
 
@@ -323,20 +330,17 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    (e.g., the node's subnet prefix), the two can be combined as follows:
 
       the node address        2001:0db8:0:cd30:123:4567:89ab:cdef
+
+
+
+Hinden, et al.            Expires 13 June 2027                  [Page 6]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
       and its subnet prefix   2001:0db8:0:cd30::/60
 
       can be abbreviated as   2001:0db8:0:cd30:123:4567:89ab:cdef/60
-
-
-
-
-
-
-
-Hinden, et al.             Expires 1 June 2027                  [Page 6]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
 2.2.3.  Recommendation for outputting IPv6 addresses
 
@@ -383,16 +387,16 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
       the longest run of consecutive 16-bit 0 fields must be shortened,
       that is, in
 
+
+
+Hinden, et al.            Expires 13 June 2027                  [Page 7]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
       2001:0:0:1:0:0:0:1
 
       the sequence with three consecutive zero fields is shortened to
-
-
-
-Hinden, et al.             Expires 1 June 2027                  [Page 7]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
       2001:0:0:1::1
 
@@ -438,17 +442,18 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
 
       ::ffff:192.0.2.1
 
+
+
+
+Hinden, et al.            Expires 13 June 2027                  [Page 8]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
 2.3.  Address Type Identification
 
    The type of an IPv6 address is identified by the high-order bits of
    the address, as follows:
-
-
-
-Hinden, et al.             Expires 1 June 2027                  [Page 8]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
       Address type         Binary prefix        IPv6 notation   Section
       ------------         -------------        -------------   -------
@@ -492,19 +497,20 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    addresses with embedded IPv4 addresses.  Additional address types or
    subtypes can be defined in the future.
 
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                  [Page 9]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
    IPv6 nodes may have considerable or little knowledge of the internal
    structure of the IPv6 address, depending on the role the node plays
    (for instance, host versus router).  At a minimum, a node may
    consider that unicast addresses (including its own) have no internal
    structure:
-
-
-
-
-Hinden, et al.             Expires 1 June 2027                  [Page 9]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
    |                           128 bits                              |
    +-----------------------------------------------------------------+
@@ -544,6 +550,18 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    Interface IDs must be viewed outside of the node that created
    Interface ID as an opaque bit string without any internal structure.
 
+
+
+
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 10]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
    Note that the uniqueness of interface identifiers is independent of
    the uniqueness of IPv6 addresses.  For example, a Global Unicast
    address may be created with an interface identifier that is only
@@ -554,14 +572,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    of the address are 000, or when the addresses are manually
    configured, or by exceptions defined in standards track documents.
    The rationale for using 64 bit Interface Identifiers can be found in
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 10]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
-
    [RFC7421].  An example of a standards track exception is [RFC6164]
    that standardises 127 bit prefixes on inter-router point-to-point
    links.
@@ -598,6 +608,16 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    source address of unspecified must never be forwarded by an IPv6
    router.
 
+
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 11]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
 2.4.3.  The Loopback Address
 
    The unicast address 0:0:0:0:0:0:0:1 is called the loopback address.
@@ -610,14 +630,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    The loopback address must not be used as the source address in IPv6
    packets that are sent outside of a single node.  An IPv6 packet with
    a destination address of loopback must never be sent outside of a
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 11]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
-
    single node and must never be forwarded by an IPv6 router.  A packet
    received on an interface with a destination address of loopback must
    be dropped.
@@ -654,6 +666,14 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    transition.  The format of the "IPv4-Compatible IPv6 address" is as
    follows:
 
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 12]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
    |                80 bits               | 16 |      32 bits        |
    +--------------------------------------+--------------------------+
    |0000..............................0000|0000|    IPv4 address     |
@@ -666,13 +686,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    current IPv6 transition mechanisms no longer use these addresses.
    New or updated implementations are not required to support this
    address type.
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 12]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
 2.4.5.2.  IPv4-Mapped IPv6 Address
 
@@ -707,6 +720,16 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    Routers must not forward any packets with Link-Local source or
    destination addresses to other links.
 
+
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 13]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
 2.4.7.  Other Local Unicast IPv6 Addresses
 
    Unique Local Addresses (ULA) [RFC4193], the current form of Local
@@ -722,13 +745,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    longer be supported in new implementations (i.e., new implementations
    must treat this prefix as Global Unicast).  Existing implementations
    and deployments may continue to use this prefix.
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 13]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
 2.5.  Anycast Addresses
 
@@ -762,6 +778,14 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    supported.  Therefore, it is expected that support for global anycast
    sets may be unavailable or very restricted.
 
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 14]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
    One expected use of anycast addresses is to identify the set of
    routers belonging to an organization providing Internet service.
    Such addresses could be used as intermediate addresses in an IPv6
@@ -776,15 +800,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
 
    The Subnet-Router anycast address is predefined.  Its format is as
    follows:
-
-
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 14]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
    |                         n bits                 |   128-n bits   |
    +------------------------------------------------+----------------+
@@ -820,6 +835,13 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
       binary 11111111 at the start of the address identifies the address
       as being a multicast address.
 
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 15]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
                                     +-+-+-+-+
       flgs is a set of 4 flags:     |0|R|P|T|
                                     +-+-+-+-+
@@ -834,13 +856,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
          "dynamically" assigned) multicast address.
 
       -  The P flag's definition and usage can be found in [RFC3306].
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 15]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
       -  The R flag's definition and usage can be found in [RFC3956].
 
@@ -869,6 +884,20 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
          must be discarded.
       -  Link-Local multicast scope spans the same topological region as
          the corresponding unicast scope.
+
+
+
+
+
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 16]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
       -  Interface-Local, Link-Local, and Realm-Local scope boundaries
          are automatically derived from physical connectivity or other
          non-multicast-related configurations.  Global scope has no
@@ -889,15 +918,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
          traffic between the Realm-Local multicast scopes defined by
          those technologies.
       -  Site-Local scope is intended to span a single site.
-
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 16]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
-
       -  Organization-Local scope is intended to span multiple sites
          belonging to a single organization.
       -  scopes labeled "(unassigned)" are available for administrators
@@ -926,6 +946,14 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    Non-permanently-assigned multicast addresses are meaningful only
    within a given scope.  For example, a group identified by the non-
    permanent, site-local multicast address ff15:0:0:0:0:0:0:101 at one
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 17]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
    site bears no relationship to a group using the same address at a
    different site, nor to a non-permanent group using the same group ID
    with a different scope, nor to a permanent group with the same group
@@ -943,16 +971,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    multicast address whose scop field contains the reserved value F; if
    such a packet is sent or received, it must be treated the same as
    packets destined to a global (scop E) multicast address.
-
-
-
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 17]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
 2.6.1.  Pre-Defined Multicast Addresses
 
@@ -984,6 +1002,14 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    assigned to any multicast group.
 
       All Nodes Addresses:          ff01:0:0:0:0:0:0:1
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 18]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
                                     ff02:0:0:0:0:0:0:1
 
    The above multicast addresses identify the group of all IPv6 nodes,
@@ -997,18 +1023,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    within scope 1 (interface-local), 2 (link-local), or 5 (site-local).
 
       Solicited-Node Address:       ff02:0:0:0:0:1:ffxx:xxxx
-
-
-
-
-
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 18]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
    Solicited-Node multicast addresses are computed as a function of a
    node's unicast and anycast addresses.  A Solicited-Node multicast
@@ -1045,6 +1059,13 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
 
       o  Its required Link-Local address for each interface.
 
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 19]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
       o  Any additional Unicast and Anycast addresses that have been
          configured for the node's interfaces (manually or
          automatically).
@@ -1058,13 +1079,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
 
       o  Multicast addresses of all other groups to which the node
          belongs.
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 19]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
    A router is required to recognize all addresses that a host is
    required to recognize, plus the following addresses as identifying
@@ -1100,6 +1114,14 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
 
       o  Protocol Registries [IANA-PR]
 
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 20]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
       o  Technical requirements for authoritative name servers [IANA-NS]
 
       o  IP Flow Information Export (IPFIX) Entities [IANA-FE]
@@ -1114,13 +1136,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    IPv6 addressing documents do not have any direct impact on Internet
    infrastructure security.  Authentication of IPv6 packets is defined
    in [RFC4302].
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 20]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
    One area relevant to IPv6 addressing is privacy.  IPv6 addresses can
    be created using interface identifiers constructed with unique stable
@@ -1155,6 +1170,14 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
 
 6.1.  Normative References
 
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 21]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
    [RFC8200]  Deering, S. and R. Hinden, "Internet Protocol, Version 6
               (IPv6) Specification", STD 86, RFC 8200,
               DOI 10.17487/RFC8200, July 2017,
@@ -1162,21 +1185,23 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
 
 6.2.  Informative References
 
-   [BCP198]   Boucadair, M., Petrescu, A., and F. Baker, "IPv6 Prefix
+   [BCP198]   Best Current Practice 198,
+              <https://www.rfc-editor.org/info/bcp198>.
+              At the time of writing, this BCP comprises the following:
+
+              Boucadair, M., Petrescu, A., and F. Baker, "IPv6 Prefix
               Length Recommendation for Forwarding", BCP 198, RFC 7608,
               DOI 10.17487/RFC7608, July 2015,
-              <http://www.rfc-editor.org/info/rfc7608>.
+              <https://www.rfc-editor.org/info/rfc7608>.
 
+   [BCP204]   Best Current Practice 204,
+              <https://www.rfc-editor.org/info/bcp204>.
+              At the time of writing, this BCP comprises the following:
 
-
-
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 21]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
+              Colitti, L., Cerf, V., Cheshire, S., and D. Schinazi,
+              "Host Address Availability Recommendations", BCP 204,
+              RFC 7934, DOI 10.17487/RFC7934, July 2016,
+              <https://www.rfc-editor.org/info/rfc7934>.
 
    [EUI64]    "IEEE, "Guidelines for 64-bit Global Identifier (EUI-64)
               Registration Authority"", March 1997,
@@ -1202,6 +1227,13 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
               <http://www.iana.org/assignments/ipv6-interface-ids/ipv6-
               interface-ids.xhtml>.
 
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 22]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
    [IANA-MA]  "Application for an IPv6 Multicast Address",
               <https://www.iana.org/form/multicast-ipv6>.
 
@@ -1223,16 +1255,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    [RFC2464]  Crawford, M., "Transmission of IPv6 Packets over Ethernet
               Networks", RFC 2464, DOI 10.17487/RFC2464, December 1998,
               <https://www.rfc-editor.org/info/rfc2464>.
-
-
-
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 22]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
    [RFC3306]  Haberman, B. and D. Thaler, "Unicast-Prefix-based IPv6
               Multicast Addresses", RFC 3306, DOI 10.17487/RFC3306,
@@ -1261,6 +1283,13 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
               DOI 10.17487/RFC4007, March 2005,
               <https://www.rfc-editor.org/info/rfc4007>.
 
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 23]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
    [RFC4038]  Shin, M., Ed., Hong, Y., Hagino, J., Savola, P., and E. M.
               Castro, "Application Aspects of IPv6 Transition",
               RFC 4038, DOI 10.17487/RFC4038, March 2005,
@@ -1278,17 +1307,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
               (CIDR): The Internet Address Assignment and Aggregation
               Plan", BCP 122, RFC 4632, DOI 10.17487/RFC4632, August
               2006, <https://www.rfc-editor.org/info/rfc4632>.
-
-
-
-
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 23]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
    [RFC4941]  Narten, T., Draves, R., and S. Krishnan, "Privacy
               Extensions for Stateless Address Autoconfiguration in
@@ -1316,6 +1334,18 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
               DOI 10.17487/RFC7217, April 2014,
               <https://www.rfc-editor.org/info/rfc7217>.
 
+
+
+
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 24]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
    [RFC7421]  Carpenter, B., Ed., Chown, T., Gont, F., Jiang, S.,
               Petrescu, A., and A. Yourtchenko, "Analysis of the 64-bit
               Boundary in IPv6 Addressing", RFC 7421,
@@ -1336,15 +1366,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
               "Recommendation on Stable IPv6 Interface Identifiers",
               RFC 8064, DOI 10.17487/RFC8064, February 2017,
               <https://www.rfc-editor.org/info/rfc8064>.
-
-
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 24]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
 Appendix A.  Modified EUI-64 Format Interface Identifiers
 
@@ -1368,6 +1389,18 @@ Appendix A.  Modified EUI-64 Format Interface Identifiers
          +----+----+----+----+----+----+
          |cccc|ccug|cccc|cccc|cccc|cccc|
          +----+----+----+----+----+----+
+
+
+
+
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 25]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
 
    written in Internet standard bit-order, where "u" is the universal/
    local bit, "g" is the individual/group bit, and "c" is the bits of
@@ -1394,14 +1427,6 @@ A.1.  Creating Modified EUI-64 Format Interface Identifiers
    interface identifiers.  This appendix describes some of these
    approaches.
 
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 25]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
-
    Links or Nodes with IEEE EUI-64 Identifiers
 
    The only change needed to transform an IEEE EUI-64 identifier to an
@@ -1426,6 +1451,13 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    |cccccc1gcccccccc|ccccccccmmmmmmmm|mmmmmmmmmmmmmmmm|mmmmmmmmmmmmmmmm|
    +----------------+----------------+----------------+----------------+
 
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 26]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
    The only change is inverting the value of the universal/local bit.
 
    Links or Nodes with IEEE 802 48-bit MACs
@@ -1447,16 +1479,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    the universal/local bit to indicate Global scope, "g" is individual/
    group bit, and "m" is the bits of the manufacturer- selected
    extension identifier.  The interface identifier would be of the form:
-
-
-
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 26]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
    |0              1|1              3|3              4|4              6|
    |0              5|6              1|2              7|8              3|
@@ -1484,6 +1506,14 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    |0000000000000000|0000000000000000|0000000000000000|0000000001001111|
    +----------------+----------------+----------------+----------------+
 
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 27]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
    Note that this results in the universal/local bit set to "0" to
    indicate local scope.
 
@@ -1506,13 +1536,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
    subnet prefix.  There are many possible approaches to select a
    subnet-prefix-unique interface identifier.  These include the
    following:
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 27]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
 
       Manual Configuration
       Node Serial Number
@@ -1537,6 +1560,16 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
           EUI-48 identifiers.
 
           This document purposely continues the use of 0xFF and 0xFE
+
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 28]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
           because it meets the requirements for IPv6 interface
           identifiers (i.e., that they must be unique on the link), IEEE
           EUI-48 and MAC-48 identifiers are syntactically equivalent,
@@ -1563,13 +1596,6 @@ Appendix B.  CHANGES SINCE RFC 4291
       added for this and addresses shown in this document were changed
       to lower case.  This includes a reference to RFC5952.
 
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 28]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
-
    o  Incorporate the updates made by RFC6052.  The change was to add a
       text in Section 2.3 that points to the IANA registries that
       records the prefix defined in RFC6052 and a number of other
@@ -1592,6 +1618,14 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
       bits in Modified EUI-64 format Internet IDs.
 
    o  Rename Section 2.4.7 to "Other Local Unicast Addresses" and
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 29]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
       rewrote the text to point to ULAs and say that Site-Local
       addresses were deprecated by RFC3879.  The format of Site-Local
       was removed.
@@ -1618,14 +1652,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
       identifier.
 
    o  Add note to Section 5 section acknowledging the authors of the
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 29]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
-
       updating documents.
 
    o  Updates to resolve the open Errata on RFC4291.  These are:
@@ -1647,6 +1673,14 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
 
          Errata ID: 2406: This errata is marked rejected.  No change is
          required.
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 30]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
 
          Errata ID: 863: This errata is marked rejected.  No change is
          required.
@@ -1675,13 +1709,6 @@ B.1.  Change History Since RFC4291
            includes a reference to RFC5942 "The IPv6 Subnet Model: The
            Relationship between Links and Subnet Prefixes".
 
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 30]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
-
       09)  Removed short paragraph about manual configuration in
            Section 2.4.1 that was added in the -08 version.
 
@@ -1703,6 +1730,14 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
            are used except when the first three bits of the address are
            000, or addresses are manually configured, or when defined by
            a standard track document.  This text was moved from
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 31]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
            Section 2.4 and is now consolidated in Section 2.4.1 Also
            removed text in Section 2.4.4 relating to 64 bit Interface
            IDs.
@@ -1730,14 +1765,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
       06)  Editorial changes.
 
       05)  Expanded Security Considerations Section to discuss privacy
-
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 31]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
-
            issues related to using stable interface identifiers to
            create IPv6 addresses, and reference solutions that mitigate
            these issues such as RFC7721, RFC4941, RFC7217.
@@ -1758,6 +1785,14 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
 
       04)  Added text and a pointer to the ULA specification in
            Section 2.4.7
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 32]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
 
       04)  Removed old IANA Considerations text, this was left from the
            baseline text from RFC4291 and should have been removed
@@ -1787,13 +1822,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
       06)  Incorporate the updates made by RFC7371.  The changes were to
            the flag bits and their definitions in Section 2.6.
 
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 32]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
-
       05)  Incorporate the updates made by RFC7346.  The change was to
            add Realm-Local scope to the multicast scope table in
            Section 2.6, and add the updating text to the same section.
@@ -1814,6 +1842,14 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
       02)  Updates to resolve the open Errata on RFC4291.  These are:
 
            Errata ID: 3480: Corrects the definition of Interface-
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 33]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
               Local multicast scope to also state that packets with
               interface-local scope received from another node must be
               discarded.
@@ -1843,13 +1879,6 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
 
       02)  Update references to current versions.
 
-
-
-Hinden, et al.             Expires 1 June 2027                 [Page 33]
-
-Internet-Draft        IPv6 Addressing Architecture         November 2026
-
-
       02)  Editorial changes.
 
       01)  Incorporate the updates made by RFC5952 regarding the text
@@ -1867,6 +1896,15 @@ Internet-Draft        IPv6 Addressing Architecture         November 2026
            differences between an RFC and Internet Draft, fixing a few
            ID Nits, and updates to the authors information.  There
            should not be any content changes to the specification.
+
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 34]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
 
 Authors' Addresses
 
@@ -1901,4 +1939,22 @@ Authors' Addresses
 
 
 
-Hinden, et al.             Expires 1 June 2027                 [Page 34]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hinden, et al.            Expires 13 June 2027                 [Page 35]

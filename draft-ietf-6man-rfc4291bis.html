@@ -26,13 +26,13 @@
     google-i18n-address 3.1.1
     intervaltree 3.2.1
     Jinja2 3.1.6
-    lxml 6.2.0
+    lxml 6.2.1
     natsort 8.4.0
-    platformdirs 4.14.9
+    platformdirs 4.14.10
     pycountry 26.2.16
     PyYAML 6.0.4
     requests 2.34.2
-    wcwidth 0.9.5
+    wcwidth 0.9.6
 -->
 <link href="draft-ietf-6man-rfc4291bis.xml" rel="alternate" type="application/rfc+xml">
 <link href="#copyright" rel="license">
@@ -1230,11 +1230,11 @@ li > p:last-of-type:only-child {
 <thead><tr>
 <td class="left">Internet-Draft</td>
 <td class="center">IPv6 Addressing Architecture</td>
-<td class="right">November 2026</td>
+<td class="right">December 2026</td>
 </tr></thead>
 <tfoot><tr>
 <td class="left">Hinden, et al.</td>
-<td class="center">Expires 1 June 2027</td>
+<td class="center">Expires 13 June 2027</td>
 <td class="right">[Page]</td>
 </tr></tfoot>
 </table>
@@ -1250,12 +1250,12 @@ li > p:last-of-type:only-child {
 <a href="https://www.rfc-editor.org/rfc/rfc4291" class="eref">4291</a> (if approved)</dd>
 <dt class="label-published">Published:</dt>
 <dd class="published">
-<time datetime="2026-11-28" class="published">28 November 2026</time>
+<time datetime="2026-12-10" class="published">10 December 2026</time>
     </dd>
 <dt class="label-intended-status">Intended Status:</dt>
 <dd class="intended-status">Standards Track</dd>
 <dt class="label-expires">Expires:</dt>
-<dd class="expires"><time datetime="2027-06-01">1 June 2027</time></dd>
+<dd class="expires"><time datetime="2027-06-13">13 June 2027</time></dd>
 <dt class="label-authors">Authors:</dt>
 <dd class="authors">
 <div class="author">
@@ -1303,7 +1303,7 @@ li > p:last-of-type:only-child {
         time. It is inappropriate to use Internet-Drafts as reference
         material or to cite them other than as "work in progress."<a href="#section-boilerplate.1-3" class="pilcrow">¶</a></p>
 <p id="section-boilerplate.1-4">
-        This Internet-Draft will expire on 1 June 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
+        This Internet-Draft will expire on 13 June 2027.<a href="#section-boilerplate.1-4" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="copyright">
@@ -1545,22 +1545,24 @@ li > p:last-of-type:only-child {
 <p id="section-2.1-2">All interfaces are required to have at least one Link-Local unicast
    address (see <a href="#Node_Required" class="auto internal xref">Section 2.7</a> for additional required
    addresses).  A single interface may also have multiple IPv6 addresses
-   of any type (unicast, anycast, and multicast) or scope.  Unicast
-   addresses with a scope greater than link-scope are not needed for
+   of any type (unicast, anycast, and multicast) or scope.  Operational
+   guidance concerning the assignment of multiple IPv6 addresses to
+   general-purpose hosts is discussed in <span>[<a href="#BCP204" class="cite xref">BCP204</a>]</span>.<a href="#section-2.1-2" class="pilcrow">¶</a></p>
+<p id="section-2.1-3">Unicast addresses with a scope greater than link-scope are not needed for
    interfaces that are not used as the origin or destination of any IPv6
    packets to or from non-neighbors.  This is sometimes convenient for
    point-to-point interfaces.  There is one exception to this addressing
-   model:<a href="#section-2.1-2" class="pilcrow">¶</a></p>
+   model:<a href="#section-2.1-3" class="pilcrow">¶</a></p>
 <ul class="normal ulEmpty">
-<li class="normal ulEmpty" id="section-2.1-3.1">
-            <p id="section-2.1-3.1.1">A unicast address or a set of unicast addresses may be assigned to
+<li class="normal ulEmpty" id="section-2.1-4.1">
+            <p id="section-2.1-4.1.1">A unicast address or a set of unicast addresses may be assigned to
       multiple physical interfaces if the implementation treats the
       multiple physical interfaces as one interface when presenting it
       to the internet layer.  This is useful for load-sharing over
-      multiple physical interfaces.<a href="#section-2.1-3.1.1" class="pilcrow">¶</a></p>
+      multiple physical interfaces.<a href="#section-2.1-4.1.1" class="pilcrow">¶</a></p>
 </li>
         </ul>
-<p id="section-2.1-4">Currently, IPv6 continues the IPv4 model in that a subnet prefix is
+<p id="section-2.1-5">Currently, IPv6 continues the IPv4 model in that a subnet prefix is
    associated with one link.  Multiple subnet prefixes may be assigned to
    the same link.
 
@@ -1571,7 +1573,7 @@ li > p:last-of-type:only-child {
    A host is by definition on-link with its default router, and that
    unicast addresses are not automatically associated with an on-link
    prefix.  See <span>[<a href="#RFC5942" class="cite xref">RFC5942</a>]</span> "The IPv6 Subnet Model: The
-   Relationship between Links and Subnet Prefixes" for more details.<a href="#section-2.1-4" class="pilcrow">¶</a></p>
+   Relationship between Links and Subnet Prefixes" for more details.<a href="#section-2.1-5" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="Rep">
@@ -3026,7 +3028,19 @@ li > p:last-of-type:only-child {
 <dl class="references">
 <dt id="BCP198">[BCP198]</dt>
         <dd>
-<span class="refAuthor">Boucadair, M.</span>, <span class="refAuthor">Petrescu, A.</span>, and <span class="refAuthor">F. Baker</span>, <span class="refTitle">"IPv6 Prefix Length Recommendation for Forwarding"</span>, <span class="seriesInfo">BCP 198</span>, <span class="seriesInfo">RFC 7608</span>, <span class="seriesInfo">DOI 10.17487/RFC7608</span>, <time datetime="2015-07" class="refDate">July 2015</time>, <span>&lt;<a href="http://www.rfc-editor.org/info/rfc7608">http://www.rfc-editor.org/info/rfc7608</a>&gt;</span>. </dd>
+<div class="refInstance">Best Current Practice 198, <span>&lt;<a href="https://www.rfc-editor.org/info/bcp198">https://www.rfc-editor.org/info/bcp198</a>&gt;</span>.<br><span>At the time of writing, this BCP comprises the following:</span>
+</div>
+<div class="refInstance" id="RFC7608">
+            <span class="refAuthor">Boucadair, M.</span>, <span class="refAuthor">Petrescu, A.</span>, and <span class="refAuthor">F. Baker</span>, <span class="refTitle">"IPv6 Prefix Length Recommendation for Forwarding"</span>, <span class="seriesInfo">BCP 198</span>, <span class="seriesInfo">RFC 7608</span>, <span class="seriesInfo">DOI 10.17487/RFC7608</span>, <time datetime="2015-07" class="refDate">July 2015</time>, <span>&lt;<a href="https://www.rfc-editor.org/info/rfc7608">https://www.rfc-editor.org/info/rfc7608</a>&gt;</span>. </div>
+</dd>
+<dd class="break"></dd>
+<dt id="BCP204">[BCP204]</dt>
+        <dd>
+<div class="refInstance">Best Current Practice 204, <span>&lt;<a href="https://www.rfc-editor.org/info/bcp204">https://www.rfc-editor.org/info/bcp204</a>&gt;</span>.<br><span>At the time of writing, this BCP comprises the following:</span>
+</div>
+<div class="refInstance" id="RFC7934">
+            <span class="refAuthor">Colitti, L.</span>, <span class="refAuthor">Cerf, V.</span>, <span class="refAuthor">Cheshire, S.</span>, and <span class="refAuthor">D. Schinazi</span>, <span class="refTitle">"Host Address Availability Recommendations"</span>, <span class="seriesInfo">BCP 204</span>, <span class="seriesInfo">RFC 7934</span>, <span class="seriesInfo">DOI 10.17487/RFC7934</span>, <time datetime="2016-07" class="refDate">July 2016</time>, <span>&lt;<a href="https://www.rfc-editor.org/info/rfc7934">https://www.rfc-editor.org/info/rfc7934</a>&gt;</span>. </div>
+</dd>
 <dd class="break"></dd>
 <dt id="EUI64">[EUI64]</dt>
         <dd>

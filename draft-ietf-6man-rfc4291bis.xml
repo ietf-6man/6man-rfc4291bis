@@ -47,7 +47,7 @@
 <?rfc sortrefs="yes" ?>
 <?rfc compact="yes" ?>
 <?rfc subcompact="no" ?>
-<rfc category="std" docName="draft-ietf-6man-rfc4291bis-09" obsoletes="4291" ipr="pre5378Trust200902">
+<rfc category="std" docName="draft-ietf-6man-rfc4291bis-10" obsoletes="4291" ipr="pre5378Trust200902">
 
 <front>
 <title abbrev="IPv6 Addressing Architecture">IP Version 6 Addressing Architecture</title>
@@ -1858,6 +1858,13 @@
     Subnet Model: The Relationship between Links and Subnet Prefixes".
     </t>
 
+    <t hangText="o">Added a reference to BCP204 in <xref target="Model"/>
+    for operational guidance on assigning multiple IPv6 addresses to
+    general-purpose hosts.</t>
+
+    <t hangText="o">Updated the reference to the IPv6 specification to
+    RFC8200.</t>
+
     <t hangText="o">Incorporate the updates made by RFC5952 in <xref
     target="Output"/> regarding the text format when outputting IPv6
     addresses.  A new section was added for this and addresses shown in
@@ -1982,6 +1989,30 @@ XXX    <t hangText="o">Changes references in <xref target="II"/> that describes
     <t><list>
 
     <t><list hangIndent="5" style="hanging">
+
+    <t hangText="10)">Incorporated the updates made by RFC8064 in <xref
+    target="II"/> to recommend RFC7217 as the default scheme for stable
+    IPv6 addresses generated with SLAAC and against embedding a stable
+    link-layer address in an interface identifier.</t>
+
+    <t hangText="10)">Added a reference to BCP204 in <xref target="Model"/>
+    for operational guidance on assigning multiple IPv6 addresses to
+    general-purpose hosts.</t>
+
+    <t hangText="10)">Replaced the reference to the RFC2460bis Internet-Draft
+    with RFC8200.</t>
+
+    <t hangText="10)">Added Dave Thaler as an author.</t>
+
+    <t hangText="10)">Updated the BCP198 reference, corrected the IANA
+    special-purpose registry title and number resources URL, and corrected
+    references to RFC7217 in this appendix.</t>
+
+    <t hangText="10)">Changed 0xFF to 0xFE in the note about IEEE EUI-64
+    identifiers in Appendix A.</t>
+
+    <t hangText="10)">Editorial changes, including spelling and grammar
+    corrections and lowercasing the Solicited-Node multicast prefix.</t>
 
     <t hangText="09)">Added text to the last paragraph in <xref
     target="Model"/> to clarify the differences on how subnets are

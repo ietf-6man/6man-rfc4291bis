@@ -6,13 +6,13 @@ Network Working Group                                          R. Hinden
 Internet-Draft                                      Check Point Software
 Obsoletes: 4291 (if approved)                                 S. Deering
 Intended status: Standards Track                                 Retired
-Expires: 13 June 2027                                          D. Thaler
+Expires: 1 July 2027                                           D. Thaler
                                                      Armidale Consulting
-                                                        10 December 2026
+                                                        28 December 2026
 
 
                   IP Version 6 Addressing Architecture
-                     draft-ietf-6man-rfc4291bis-09
+                     draft-ietf-6man-rfc4291bis-10
 
 Abstract
 
@@ -40,7 +40,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 13 June 2027.
+   This Internet-Draft will expire on 1 July 2027.
 
 Copyright Notice
 
@@ -53,7 +53,7 @@ Copyright Notice
 
 
 
-Hinden, et al.            Expires 13 June 2027                  [Page 1]
+Hinden, et al.             Expires 1 July 2027                  [Page 1]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -109,7 +109,7 @@ Table of Contents
 
 
 
-Hinden, et al.            Expires 13 June 2027                  [Page 2]
+Hinden, et al.             Expires 1 July 2027                  [Page 2]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -165,7 +165,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                  [Page 3]
+Hinden, et al.             Expires 1 July 2027                  [Page 3]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -221,7 +221,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                  [Page 4]
+Hinden, et al.             Expires 1 July 2027                  [Page 4]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -277,7 +277,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                  [Page 5]
+Hinden, et al.             Expires 1 July 2027                  [Page 5]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -333,7 +333,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                  [Page 6]
+Hinden, et al.             Expires 1 July 2027                  [Page 6]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -389,7 +389,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                  [Page 7]
+Hinden, et al.             Expires 1 July 2027                  [Page 7]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -445,7 +445,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                  [Page 8]
+Hinden, et al.             Expires 1 July 2027                  [Page 8]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -501,7 +501,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                  [Page 9]
+Hinden, et al.             Expires 1 July 2027                  [Page 9]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -557,7 +557,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 10]
+Hinden, et al.             Expires 1 July 2027                 [Page 10]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -613,7 +613,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 11]
+Hinden, et al.             Expires 1 July 2027                 [Page 11]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -669,7 +669,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 12]
+Hinden, et al.             Expires 1 July 2027                 [Page 12]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -725,7 +725,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 13]
+Hinden, et al.             Expires 1 July 2027                 [Page 13]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -781,7 +781,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 14]
+Hinden, et al.             Expires 1 July 2027                 [Page 14]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -837,7 +837,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 15]
+Hinden, et al.             Expires 1 July 2027                 [Page 15]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -893,7 +893,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 16]
+Hinden, et al.             Expires 1 July 2027                 [Page 16]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -949,7 +949,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 17]
+Hinden, et al.             Expires 1 July 2027                 [Page 17]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -1005,7 +1005,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 18]
+Hinden, et al.             Expires 1 July 2027                 [Page 18]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -1061,7 +1061,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 19]
+Hinden, et al.             Expires 1 July 2027                 [Page 19]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -1117,7 +1117,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 20]
+Hinden, et al.             Expires 1 July 2027                 [Page 20]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -1173,7 +1173,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 21]
+Hinden, et al.             Expires 1 July 2027                 [Page 21]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -1229,7 +1229,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 22]
+Hinden, et al.             Expires 1 July 2027                 [Page 22]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -1285,7 +1285,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 23]
+Hinden, et al.             Expires 1 July 2027                 [Page 23]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -1341,7 +1341,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 24]
+Hinden, et al.             Expires 1 July 2027                 [Page 24]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -1397,7 +1397,7 @@ Appendix A.  Modified EUI-64 Format Interface Identifiers
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 25]
+Hinden, et al.             Expires 1 July 2027                 [Page 25]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -1453,7 +1453,7 @@ A.1.  Creating Modified EUI-64 Format Interface Identifiers
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 26]
+Hinden, et al.             Expires 1 July 2027                 [Page 26]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -1509,7 +1509,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 27]
+Hinden, et al.             Expires 1 July 2027                 [Page 27]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -1565,7 +1565,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 28]
+Hinden, et al.             Expires 1 July 2027                 [Page 28]
 
 Internet-Draft        IPv6 Addressing Architecture         December 2026
 
@@ -1591,6 +1591,12 @@ Appendix B.  CHANGES SINCE RFC 4291
       a reference to RFC5942 "The IPv6 Subnet Model: The Relationship
       between Links and Subnet Prefixes".
 
+   o  Added a reference to BCP204 in Section 2.1 for operational
+      guidance on assigning multiple IPv6 addresses to general-purpose
+      hosts.
+
+   o  Updated the reference to the IPv6 specification to RFC8200.
+
    o  Incorporate the updates made by RFC5952 in Section 2.2.3 regarding
       the text format when outputting IPv6 addresses.  A new section was
       added for this and addresses shown in this document were changed
@@ -1610,6 +1616,16 @@ Appendix B.  CHANGES SINCE RFC 4291
       removed text in Section 2.4.4 relating to 64 bit Interface IDs.
 
    o  Added text to Section 2.4 summarizing IPv6 unicast routing and
+
+
+
+
+
+Hinden, et al.             Expires 1 July 2027                 [Page 29]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
       referencing BCP198, citing RFC6164 as an example of longer
       prefixes, and that IIDs are required to be 64 bits long as
       described in RFC7421.
@@ -1618,14 +1634,6 @@ Appendix B.  CHANGES SINCE RFC 4291
       bits in Modified EUI-64 format Internet IDs.
 
    o  Rename Section 2.4.7 to "Other Local Unicast Addresses" and
-
-
-
-Hinden, et al.            Expires 13 June 2027                 [Page 29]
-
-Internet-Draft        IPv6 Addressing Architecture         December 2026
-
-
       rewrote the text to point to ULAs and say that Site-Local
       addresses were deprecated by RFC3879.  The format of Site-Local
       was removed.
@@ -1666,6 +1674,14 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
          required.
 
          Errata ID: 2735: This errata is marked rejected.  No change is
+
+
+
+Hinden, et al.             Expires 1 July 2027                 [Page 30]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
          required.
 
          Errata ID: 4406: This errata is marked rejected.  No change is
@@ -1673,14 +1689,6 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
 
          Errata ID: 2406: This errata is marked rejected.  No change is
          required.
-
-
-
-
-Hinden, et al.            Expires 13 June 2027                 [Page 30]
-
-Internet-Draft        IPv6 Addressing Architecture         December 2026
-
 
          Errata ID: 863: This errata is marked rejected.  No change is
          required.
@@ -1703,6 +1711,38 @@ B.1.  Change History Since RFC4291
    Internet-Draft version in which the change was made.
 
    Working Group Internet Drafts
+
+      10)  Incorporated the updates made by RFC8064 in Section 2.4.1 to
+           recommend RFC7217 as the default scheme for stable IPv6
+           addresses generated with SLAAC and against embedding a stable
+           link-layer address in an interface identifier.
+
+      10)  Added a reference to BCP204 in Section 2.1 for operational
+           guidance on assigning multiple IPv6 addresses to general-
+           purpose hosts.
+
+      10)  Replaced the reference to the RFC2460bis Internet-Draft with
+           RFC8200.
+
+      10)  Added Dave Thaler as an author.
+
+      10)  Updated the BCP198 reference, corrected the IANA special-
+           purpose registry title and number resources URL, and
+           corrected references to RFC7217 in this appendix.
+
+
+
+
+Hinden, et al.             Expires 1 July 2027                 [Page 31]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
+      10)  Changed 0xFF to 0xFE in the note about IEEE EUI-64
+           identifiers in Appendix A.
+
+      10)  Editorial changes, including spelling and grammar corrections
+           and lowercasing the Solicited-Node multicast prefix.
 
       09)  Added text to the last paragraph in Section 2.1 to clarify
            the differences on how subnets are handled in IPv4 and IPv6,
@@ -1730,14 +1770,6 @@ B.1.  Change History Since RFC4291
            are used except when the first three bits of the address are
            000, or addresses are manually configured, or when defined by
            a standard track document.  This text was moved from
-
-
-
-Hinden, et al.            Expires 13 June 2027                 [Page 31]
-
-Internet-Draft        IPv6 Addressing Architecture         December 2026
-
-
            Section 2.4 and is now consolidated in Section 2.4.1 Also
            removed text in Section 2.4.4 relating to 64 bit Interface
            IDs.
@@ -1753,6 +1785,15 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
            long as described in RFC7421.
 
       07)  Based on review by Brian Haberman added reference to RFC5952
+
+
+
+
+Hinden, et al.             Expires 1 July 2027                 [Page 32]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
            in Section 2.2.3, corrected case errors in Section 2.6.1, and
            added a reference to the IANA Multicast address registry in
            Section 2.6.1.
@@ -1786,14 +1827,6 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
       04)  Added text and a pointer to the ULA specification in
            Section 2.4.7
 
-
-
-
-Hinden, et al.            Expires 13 June 2027                 [Page 32]
-
-Internet-Draft        IPv6 Addressing Architecture         December 2026
-
-
       04)  Removed old IANA Considerations text, this was left from the
            baseline text from RFC4291 and should have been removed
            earlier.
@@ -1807,6 +1840,16 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
            implementation experience.
 
       01)  Revised Section 2.4.1 on Interface Identifiers to reflect
+
+
+
+
+
+Hinden, et al.             Expires 1 July 2027                 [Page 33]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
            current approach, this included saying Modified EUI-64
            identifiers not recommended and moved the text describing the
            format to Appendix A.
@@ -1842,14 +1885,6 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
       02)  Updates to resolve the open Errata on RFC4291.  These are:
 
            Errata ID: 3480: Corrects the definition of Interface-
-
-
-
-Hinden, et al.            Expires 13 June 2027                 [Page 33]
-
-Internet-Draft        IPv6 Addressing Architecture         December 2026
-
-
               Local multicast scope to also state that packets with
               interface-local scope received from another node must be
               discarded.
@@ -1863,6 +1898,14 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
               change is required.
 
               Errata ID: 4406: This errata is marked rejected.  No
+
+
+
+Hinden, et al.             Expires 1 July 2027                 [Page 34]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
+
+
               change is required.
 
               Errata ID: 2406: This errata is marked rejected.  No
@@ -1897,15 +1940,6 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
            ID Nits, and updates to the authors information.  There
            should not be any content changes to the specification.
 
-
-
-
-
-Hinden, et al.            Expires 13 June 2027                 [Page 34]
-
-Internet-Draft        IPv6 Addressing Architecture         December 2026
-
-
 Authors' Addresses
 
    Robert M. Hinden
@@ -1920,6 +1954,12 @@ Authors' Addresses
    Retired
    Vancouver British Columbia
    Canada
+
+
+
+Hinden, et al.             Expires 1 July 2027                 [Page 35]
+
+Internet-Draft        IPv6 Addressing Architecture         December 2026
 
 
    Dave Thaler
@@ -1957,4 +1997,20 @@ Authors' Addresses
 
 
 
-Hinden, et al.            Expires 13 June 2027                 [Page 35]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hinden, et al.             Expires 1 July 2027                 [Page 36]

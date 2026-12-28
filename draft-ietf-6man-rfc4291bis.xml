@@ -64,10 +64,8 @@
           <code>94070</code>
           <country>USA</country>
         </postal>
-        <phone></phone>
-	<facsimile></facsimile>
         <email>bob.hinden@gmail.com</email>
-        <!-- uri and facsimile elements may also be added -->
+        <!-- phone, uri, and facsimile elements may also be added -->
       </address>
 </author>
 
@@ -83,10 +81,7 @@
           <code></code>
           <country>Canada</country>
         </postal>
-        <phone></phone>
-	<facsimile></facsimile>
-        <email></email>
-        <!-- uri and facsimile elements may also be added -->
+        <!-- phone, uri, and facsimile elements may also be added -->
       </address>
 </author>
 
@@ -102,10 +97,8 @@
           <code>98250</code>
           <country>USA</country>
         </postal>
-        <phone></phone>
-	<facsimile></facsimile>
-        <email></email>
-        <!-- uri and facsimile elements may also be added -->
+        <email>dave.thaler.ietf@gmail.com</email>
+        <!-- phone, uri, and facsimile elements may also be added -->
       </address>
 </author>
 

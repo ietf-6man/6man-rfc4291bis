@@ -1966,7 +1966,7 @@ Internet-Draft        IPv6 Addressing Architecture         December 2026
    Armidale Consulting
    Friday Harbor, WA 98250
    United States of America
-
+   Email: dave.thaler.ietf@gmail.com
 
 
 

@@ -47,7 +47,7 @@
 <?rfc sortrefs="yes" ?>
 <?rfc compact="yes" ?>
 <?rfc subcompact="no" ?>
-<rfc category="std" docName="draft-ietf-6man-rfc4291bis-09" obsoletes="4291" ipr="pre5378Trust200902">
+<rfc category="std" docName="draft-ietf-6man-rfc4291bis-10" obsoletes="4291" ipr="pre5378Trust200902">
 
 <front>
 <title abbrev="IPv6 Addressing Architecture">IP Version 6 Addressing Architecture</title>
